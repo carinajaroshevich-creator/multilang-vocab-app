@@ -25,7 +25,7 @@ except ImportError:
 # See https://docs.djangoproject.com/en/6.0/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-^%+4o=(v)xslp$l7qib#k%561kpwoh*92vy-^p9*z&#3dnptkx'
+
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
